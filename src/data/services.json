@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "Matematika",
+        "icon": "calculate",
+        "span": "col-span-2",
+        "basePrice": 20000,
+        "description": "Aljabar, Kalkulus, Statistika, dan materi matematika lainnya."
+    },
+    {
+        "id": 2,
+        "title": "Sejarah",
+        "icon": "history",
+        "span": "col-span-2",
+        "basePrice": 15000,
+        "description": "Ringkasan bab, Makalah Sejarah, dan analisis peristiwa penting."
+    },
+    {
+        "id": 3,
+        "title": "Presentasi (PPT)",
+        "icon": "slideshow",
+        "span": "col-span-2",
+        "basePrice": 30000,
+        "description": "Slide estetik, animasi modern, dan penyusunan materi lengkap."
+    },
+    {
+        "id": 4,
+        "title": "Fisika/Kimia",
+        "icon": "science",
+        "span": "col-span-2",
+        "basePrice": 25000,
+        "description": "Pengerjaan soal sulit, laporan praktikum, dan pemahaman konsep."
+    },
+    {
+        "id": 5,
+        "title": "Esai & Artikel",
+        "icon": "article",
+        "span": "col-span-2",
+        "basePrice": 35000,
+        "description": "Bahasa Indonesia & Inggris, Orisinalitas dijamin tinggi."
+    },
+    {
+        "id": 6,
+        "title": "Tugas Design",
+        "icon": "design",
+        "span": "col-span-2",
+        "basePrice": 40000,
+        "description": "Poster, Logo, Desain Feed Sosial Media, dan desain grafis lainnya."
+    }
+]
